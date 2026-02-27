@@ -1,0 +1,13 @@
+.cardStyle {
+  border: 2px solid black;
+  border-radius: 8px;
+  width: 180px;
+  height: 150px;
+  margin-right: 10px;
+}
+.cardStyleOutOfStock {
+  background-color: #e4e3e3ff;
+}
+.outOfStockText {
+  color: red;
+}

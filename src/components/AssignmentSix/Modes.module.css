@@ -1,0 +1,11 @@
+.lightMode {
+  background-color: #ffffff;
+  color: black;
+  min-height: 100vh;
+}
+.darkMode {
+  background-color: #121212;
+  color: white;
+
+  min-height: 100vh;
+}

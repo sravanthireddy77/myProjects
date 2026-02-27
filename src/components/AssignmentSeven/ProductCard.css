@@ -1,0 +1,14 @@
+.cardStyle {
+  border: 1px solid black;
+  border-radius: 8px;
+  width: 180px;
+  height: 150px;
+  margin-right: 10px;
+  background-color: rgb(247, 246, 244);
+}
+.available {
+  color: green;
+}
+.notAvailable {
+  color: red;
+}

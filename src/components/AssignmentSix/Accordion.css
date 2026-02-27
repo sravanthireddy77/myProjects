@@ -1,0 +1,23 @@
+.accordionContainer {
+  width: 500px;
+  background-color: rgb(236, 234, 234);
+  margin: 10px;
+  /* give height so vertical centering works */
+  border: 1px solid #ccc;
+  color: black;
+  font-weight: bold;
+  text-align: left;
+  /* padding: 10px; */
+  font-size: 30px;
+}
+
+.accordionHeader {
+  background-color: #cecaca;
+  padding: 10px;
+}
+.accordionContent {
+  background-color: white;
+  padding: 10px;
+  font-size: 30px;
+  font-weight: 200;
+}

@@ -1,0 +1,9 @@
+.buttonLikeStyle {
+  background-color: green;
+}
+.buttonDislikeStyle {
+  background-color: red;
+}
+button {
+  margin: 10px;
+}
